@@ -1,0 +1,15 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#050505"/>
+  <circle cx="1060" cy="130" r="280" fill="#229ED9" opacity=".25"/>
+  <rect x="70" y="70" width="1140" height="580" rx="34" fill="#0B0B0B" stroke="#FFFFFF" stroke-opacity=".14"/>
+  <text x="120" y="150" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="900">Telegram Automation Bot</text>
+  <text x="120" y="194" fill="#BDBDBD" font-family="Arial, Helvetica, sans-serif" font-size="24">Bot de Telegram para rotinas, respostas automaticas, funis e alertas operacionais.</text>
+  <g transform="translate(120 260)">
+    <rect x="0" y="0" width="220" height="110" rx="20" fill="#FFFFFF" stroke="#FFFFFF" stroke-opacity=".14"/><text x="24" y="48" fill="#000000" font-family="Arial" font-size="18" font-weight="800">8 automacoes</text><text x="24" y="78" fill="#111111" font-family="Arial" font-size="14">Portfolio metric</text><rect x="250" y="0" width="220" height="110" rx="20" fill="#111111" stroke="#FFFFFF" stroke-opacity=".14"/><text x="274" y="48" fill="#FFFFFF" font-family="Arial" font-size="18" font-weight="800">1.9k leads</text><text x="274" y="78" fill="#A1A1AA" font-family="Arial" font-size="14">Portfolio metric</text><rect x="500" y="0" width="220" height="110" rx="20" fill="#111111" stroke="#FFFFFF" stroke-opacity=".14"/><text x="524" y="48" fill="#FFFFFF" font-family="Arial" font-size="18" font-weight="800">4 funis</text><text x="524" y="78" fill="#A1A1AA" font-family="Arial" font-size="14">Portfolio metric</text><rect x="750" y="0" width="220" height="110" rx="20" fill="#111111" stroke="#FFFFFF" stroke-opacity=".14"/><text x="774" y="48" fill="#FFFFFF" font-family="Arial" font-size="18" font-weight="800">99.9% uptime</text><text x="774" y="78" fill="#A1A1AA" font-family="Arial" font-size="14">Portfolio metric</text>
+  </g>
+  <rect x="120" y="430" width="720" height="140" rx="22" fill="#111111" stroke="#FFFFFF" stroke-opacity=".12"/>
+  <path d="M160 530C240 450 330 535 420 480C510 425 580 535 800 462" stroke="#229ED9" stroke-width="8" stroke-linecap="round"/>
+  <rect x="880" y="430" width="280" height="140" rx="22" fill="#FFFFFF"/>
+  <text x="910" y="488" fill="#000000" font-family="Arial" font-size="22" font-weight="900">Automacao</text>
+  <text x="910" y="525" fill="#111111" font-family="Arial" font-size="16">Production-ready UI</text>
+</svg>
